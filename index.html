@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eclipse Shop</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/all.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-light bg-white shadow-sm px-4">
+    <a class="navbar-brand" href="index.html">ECLIPSE</a>
+    <div id="nav-actions"></div>
+  </nav>
+
+  <!-- Mini Cart -->
+<div id="miniCart" class="position-fixed top-0 end-0 bg-white shadow-lg p-3 rounded"
+     style="width: 300px; height: 100%; display: none; overflow-y: auto; z-index: 1050;">
+  <h5 class="mb-3">My Cart</h5>
+  <div id="miniCartItems"></div>
+  <hr>
+  <h6>Total: $<span id="miniCartTotal">0</span></h6>
+  <button class="btn btn-success w-100 mt-2" onclick="window.location.href='cart.html'">
+    Go to Cart
+  </button>
+</div>
+
+
+  <!-- Search and Filter -->
+  <div class="container my-4">
+    <div class="row g-2 align-items-center">
+      <div class="col-md-3">
+        <select class="form-select">
+          <option value="0" selected>Search by product name</option>
+          <option value="1">Search by Category</option>
+        </select>
+      </div>
+      <div class="col-md-6">
+        <input type="text" class="form-control" placeholder="Search...">
+      </div>
+      <div class="col-md-3">
+        <button class="btn btn-dark w-100">Search</button>
+      </div>
+    </div>
+  </div>
+  <!-- Products -->
+  <div class="container">
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="card product-card">
+          <img src="images/golden-watch-prod1.png" class="card-img-top" alt="Golden Watch">
+          <div class="card-body text-center">
+            <h5 class="card-title">Golden Watch</h5>
+            <p class="mb-1">Price: $400</p>
+            <p class="mb-1">Price: <del>$520</del></p>
+            <p class="text-muted">Category: Wathes</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <i class="fas fa-heart wishlist need-login"></i>
+              <button class="btn btn-primary btn-sm need-login">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card product-card">
+          <img src="images/Silver-Necklace-prod2.png" class="card-img-top" alt="Silver Necklace">
+          <div class="card-body text-center">
+            <h5 class="card-title">Silver Necklace</h5>
+            <p class="mb-1">Price: $150</p>
+            <p class="mb-1">Price: <del>$270</del></p>
+            <p class="text-muted">Category: Necklace</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <i class="fas fa-heart wishlist need-login"></i>
+              <button class="btn btn-primary btn-sm need-login">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card product-card">
+          <img src="images/Golden-Earrings-prod3.png" class="card-img-top" alt="Golden Earrings">
+          <div class="card-body text-center">
+            <h5 class="card-title">Golden Earrings</h5>
+            <p class="mb-1">Price: $200</p>
+            <p class="mb-1">Price: <del>$280</del></p>
+            <p class="text-muted">Category: Earrings</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <i class="fas fa-heart wishlist need-login"></i>
+              <button class="btn btn-primary btn-sm need-login">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card product-card">
+          <img src="images/black-wacth men-prod4.png" class="card-img-top" alt="Golden Earrings">
+          <div class="card-body text-center">
+            <h5 class="card-title">black wacth</h5>
+            <p class="mb-1">Price: $220</p>
+            <p class="mb-1">Price: <del>$300</del></p>
+            <p class="text-muted">Category: Earrings</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <i class="fas fa-heart wishlist need-login"></i>
+              <button class="btn btn-primary btn-sm need-login">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card product-card">
+          <img src="images/Silver-Necklace-men-prod5.png" class="card-img-top" alt="Golden Earrings">
+          <div class="card-body text-center">
+            <h5 class="card-title">Necklace men</h5>
+            <p class="mb-1">Price: $180</p>
+            <p class="mb-1">Price: <del>$220</del></p>
+            <p class="text-muted">Category: Earrings</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <i class="fas fa-heart wishlist need-login"></i>
+              <button class="btn btn-primary btn-sm need-login">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card product-card">
+          <img src="images/Silver-ring-men-prod6.png" class="card-img-top" alt="Golden Earrings">
+          <div class="card-body text-center">
+            <h5 class="card-title">ring men</h5>
+            <p class="mb-1">Price: $150</p>
+            <p class="mb-1">Price: <del>$240</del></p>
+            <p class="text-muted">Category: Earrings</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <i class="fas fa-heart wishlist need-login"></i>
+              <button class="btn btn-primary btn-sm need-login">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card product-card">
+          <img src="images/bracelet-men-prod7.png" class="card-img-top" alt="Golden Earrings">
+          <div class="card-body text-center">
+            <h5 class="card-title">bracelet men</h5>
+            <p class="mb-1">Price: $170</p>
+            <p class="mb-1">Price: <del>$200</del></p>
+            <p class="text-muted">Category: Earrings</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <i class="fas fa-heart wishlist need-login"></i>
+              <button class="btn btn-primary btn-sm need-login">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card product-card">
+          <img src="images/bracelet-wommen-prod8.png" class="card-img-top" alt="Golden Earrings">
+          <div class="card-body text-center">
+            <h5 class="card-title">bracelet wommen</h5>
+            <p class="mb-1">Price: $175</p>
+            <p class="mb-1">Price: <del>$220</del></p>
+            <p class="text-muted">Category: Earrings</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <i class="fas fa-heart wishlist need-login"></i>
+              <button class="btn btn-primary btn-sm need-login">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card product-card">
+          <img src="images/bracelet-wommen-prod9.png" class="card-img-top" alt="Golden Earrings">
+          <div class="card-body text-center">
+            <h5 class="card-title">Golden Earrings</h5>
+            <p class="mb-1">Price: $200</p>
+            <p class="mb-1">Price: <del>$250</del></p>
+            <p class="text-muted">Category: Earrings</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <i class="fas fa-heart wishlist need-login"></i>
+              <button class="btn btn-primary btn-sm">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js" defer></script>
+</body>
+</html>
